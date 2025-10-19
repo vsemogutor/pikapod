@@ -1,0 +1,36 @@
+# FastAPI and server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.6
+
+# Pydantic for data validation
+pydantic==2.9.2
+pydantic-settings==2.6.1
+
+# Async support
+aiohttp==3.11.11
+asyncio==3.4.3
+websockets==14.1
+httpx==0.28.1
+
+# LangChain and LangGraph for AI
+langchain==0.3.14
+langchain-core==0.3.29
+langgraph==0.2.62
+langchain-google-genai==2.0.9
+
+# Logging
+loguru==0.7.2
+
+# ElevenLabs for conversational AI
+elevenlabs==2.18.0
+
+# File handling
+python-dotenv==1.0.1
+
+# CORS support (included in FastAPI)
+# WebSocket support (included in FastAPI)
+
+# For accessing parent modules
+# Note: The existing src modules (audio_engine, video_engine, etc.) 
+# should be accessible via sys.path manipulation in the code

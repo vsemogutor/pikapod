@@ -1,0 +1,30 @@
+{
+  "id": "20251019_102702_ab0f91d8",
+  "title": "Pika-Power: Pikachu's Enduring Appeal in the Tech Age",
+  "prompt": "pikachu\n",
+  "status": "completed",
+  "characters": [
+    {
+      "id": "Maya_Chen",
+      "name": "Maya Chen",
+      "role": "Host",
+      "description": "Tech journalist and podcast host specializing in consumer technology and policy.",
+      "avatar_id": "Maya Chen",
+      "voice_id": "Juniper"
+    },
+    {
+      "id": "Ben_Rodrigues",
+      "name": "Ben Rodrigues",
+      "role": "Co-Host",
+      "description": "An unfiltered, egotistical AI with zero chill, somehow hired to give commentary on emerging technology, ethics, and the so-called 'limits of AI.'",
+      "avatar_id": "Ben Rodrigues",
+      "voice_id": "bytehole"
+    }
+  ],
+  "length_minutes": 3,
+  "actual_duration": 2.8533333333333335,
+  "created_at": "2025-10-19T17:27:02.088912",
+  "updated_at": "2025-10-19T17:27:57.597992",
+  "generation_time_seconds": 277.9296407699585,
+  "error": null
+}

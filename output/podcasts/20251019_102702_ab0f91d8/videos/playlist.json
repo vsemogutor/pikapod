@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "file": "01_01_Pikachu_More_Than_Just_a_Mascot_01.mp4",
+      "duration": 73.88,
+      "number": 1
+    },
+    {
+      "file": "02_02_Bens_Bitter_Take_Is_Pikachu_Overrated_01.mp4",
+      "duration": 85.28,
+      "number": 2
+    },
+    {
+      "file": "03_03_Pikachu_and_Future_Tech_Whats_Next_01.mp4",
+      "duration": 45.36,
+      "number": 3
+    }
+  ],
+  "generation_date": "2025-10-19T10:31:40.011086",
+  "type": "podcast",
+  "duration": 204.51999999999998,
+  "transcript_file": "output\\podcasts\\20251019_102702_ab0f91d8\\transcript.json",
+  "show_name": "Pika-Power: Pikachu's Enduring Appeal in the Tech Age"
+}

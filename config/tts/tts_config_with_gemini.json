@@ -1,0 +1,7 @@
+{
+  "rules": [
+    {"provider": "gemini"},
+    {"provider": "elevenlabs"},
+    {"provider": "openai"}
+  ]
+} 

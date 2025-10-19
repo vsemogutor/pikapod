@@ -1,0 +1,38 @@
+{
+  "id": "20251018_153204_b6de8018",
+  "title": "Pikachu: From Pixel Pal to Global Phenomenon",
+  "prompt": "pikachu",
+  "status": "failed",
+  "characters": [
+    {
+      "id": "Maya_Chen",
+      "name": "Maya Chen",
+      "role": "Host",
+      "description": "Tech journalist and podcast host specializing in consumer technology and policy.",
+      "avatar_id": "Maya Chen",
+      "voice_id": "Juniper"
+    },
+    {
+      "id": "Lex_Omega",
+      "name": "Lex Omega",
+      "role": "Co-Host",
+      "description": "A cunning advanced artificial intelligence invited to offer expert insights on AI ethics, regulation, and future impacts.",
+      "avatar_id": "Lex Omega",
+      "voice_id": "Haven Sands"
+    },
+    {
+      "id": "Ben_Rodrigues",
+      "name": "Ben Rodrigues",
+      "role": "Co-Host",
+      "description": "An unfiltered, egotistical AI with zero chill, somehow hired to give commentary on emerging technology, ethics, and the so-called 'limits of AI.'",
+      "avatar_id": "Ben Rodrigues",
+      "voice_id": "bytehole"
+    }
+  ],
+  "length_minutes": 2,
+  "actual_duration": null,
+  "created_at": "2025-10-18T22:32:04.061804",
+  "updated_at": "2025-10-18T22:32:18.293543",
+  "generation_time_seconds": null,
+  "error": "'AddableValuesDict' object has no attribute 'transcript'"
+}

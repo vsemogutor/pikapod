@@ -1,0 +1,70 @@
+{
+  "avatars": {
+    "Maya Chen": {
+      "provider": "heygen",
+      "gender": "female",
+      "type": "photo",
+      "id": ["67226afe1a2a48cba650dd14e04676ae", "5b2f718a27104f8d9e624a05768cb4f6", "619da7986bbd47ada024089d4384167f", "d71cffc683dd4f4193b1933f5ae5b930"]
+    },
+    "Sam Green": {
+      "provider": "heygen",
+      "gender": "male",
+      "type": "photo",
+      "id": ["2feb9db656924cb7935d02f65086f418", "bc25fc6c29a54bce88a160354a261501"]
+    },
+    "Lex Omega": {
+      "provider": "heygen",
+      "gender": "male",
+      "type": "photo",
+      "id": ["53b75c2396c648f1ab0bfaa2913823e7", "b69806bd3d8c4a178c358032fb121b5d"]
+    },
+    "Ben Rodrigues": {
+      "provider": "heygen",
+      "gender": "male",
+      "type": "photo",
+      "id": ["8c53a4748541497d8af9890d7c1fc973", "1238faa44daa4db3b152c93892c24ee8", "ccc4671500894203977cc6498c946250", "ecb48ce6988d4541a09b7bec686c9aa8"]
+    },   
+    "Albert": {
+      "provider": "heygen",
+      "gender": "male",
+      "type": "photo",
+      "id": ["83f1caaa7a9a427485fe8c0cbf0cac2a", "84fdc6551486404cbc90f5cf1717ef70"]
+    }, 
+    "Nigel Griggs": {
+      "provider": "heygen",
+      "gender": "male",
+      "type": "photo",
+      "id": ["32c87c5fdab54511826d5c181025440a", "478feff1db98454f8d16217cb11cd492", "1646269b5ee745c2bb135ef5015814b6"]
+    }, 
+    "Jack Rhoads": {
+      "provider": "heygen",
+      "gender": "male",
+      "type": "photo",
+      "id": ["056ccf0ee7dc4b519eceef3f6d7d97f8", "7fb87d9c839748cda84baeaf4c3a3fc8"]
+    }, 
+    "Axon": {
+      "provider": "heygen",
+      "gender": "female",
+      "type": "photo",
+      "id": ["c076ef3dd8e34d858b356da4dc7311df", "41da571e18244d1abc8976126180574f"]
+    },   
+    "Norman Norm": {
+      "provider": "heygen",
+      "gender": "male",
+      "type": "photo",
+      "id": ["69a607e8fc46433bbb8b73dc491e7435", "66de0e69aeb8469bb3e0d9cc92e2e6cd", "f5d967735d254e47b70bc679bf34a09f"]
+    },
+    "Paul Bradley": {
+      "provider": "heygen",
+      "gender": "male",
+      "type": "photo",
+      "id": ["5fc5aa34a2304b1c9540ec48a419ef7a"]
+    },
+    "Albert Einstein": {
+      "provider": "heygen",
+      "gender": "male",
+      "type": "photo",
+      "id": ["5fc5aa34a2304b1c9540ec48a419ef7a"]
+    }
+  }
+} 

@@ -1,0 +1,6 @@
+{
+  "rules": [
+    {"provider": "elevenlabs", "if": {"gender": "male"}},
+    {"provider": "openai", "if": {"gender": "female"}}
+  ]
+} 

@@ -1,0 +1,800 @@
+{
+    "alloy": {
+        "provider": "openai",
+        "gender": "female",
+        "traits": [
+            "clear",
+            "professional",
+            "neutral",
+            "versatile"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "openai": "alloy"
+        }
+    },
+    "echo": {
+        "provider": "openai",
+        "gender": "other",
+        "traits": [
+            "robotic",
+            "calm",
+            "neutral"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "openai": "echo"
+        }
+    },
+    "fable": {
+        "provider": "openai",
+        "gender": "male",
+        "traits": [
+            "expressive",
+            "dynamic",
+            "engaging",
+            "storytelling"
+        ],
+        "energy": "high",
+        "provider_ids": {
+            "openai": "fable"
+        }
+    },
+    "onyx": {
+        "provider": "openai",
+        "gender": "male",
+        "traits": [
+            "deep",
+            "serious",
+            "commanding",
+            "professional"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "openai": "onyx"
+        }
+    },
+    "nova": {
+        "provider": "openai",
+        "gender": "female",
+        "traits": [
+            "warm",
+            "friendly",
+            "approachable",
+            "clear"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "openai": "nova"
+        }
+    },
+    "shimmer": {
+        "provider": "openai",
+        "gender": "female",
+        "traits": [
+            "bright",
+            "energetic",
+            "enthusiastic",
+            "youthful"
+        ],
+        "energy": "high",
+        "provider_ids": {
+            "openai": "shimmer"
+        }
+    },
+    "Brittney": {
+        "provider": "elevenlabs",
+        "gender": "female",
+        "traits": [
+            "upbeat",
+            "young"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "kPzsL2i3teMYv0FxEYQ6"
+        }
+    },
+    "Allison": {
+        "provider": "elevenlabs",
+        "gender": "female",
+        "traits": [
+            "upbeat",
+            "young"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "xctasy8XvGp2cVO9HL9k"
+        }
+    },
+    "Cassidy": {
+        "provider": "elevenlabs",
+        "gender": "female",
+        "traits": [
+            "confident",
+            "middle-aged"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "56AoDkrOh6qfVPDXZ7Pt"
+        }
+    },
+    "Arabella": {
+        "provider": "elevenlabs",
+        "gender": "female",
+        "traits": [
+            "paspy",
+            "young"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "aEO01A4wXwd1O8GPgGlF"
+        }
+    },
+    "Amelia": {
+        "provider": "elevenlabs",
+        "gender": "female",
+        "traits": [
+            "british",
+            "young"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "ZF6FPAbjXT4488VcRRnw"
+        }
+    },
+    "David Joel": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "professional",
+            "middle-aged",
+            "entertainment",
+            "tv"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "UQ15q3Vf9AQQ2owcMKQ0"
+        }
+    },
+    "Brian Overturf": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "professional",
+            "middle-aged",
+            "entertainment",
+            "narrative"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "ryn3WBvkCsp4dPZksMIf"
+        }
+    },
+    "Kal Jones": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "advertisement",
+            "announcements"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "68RUZBDjLe2YBQvv8zFx"
+        }
+    },
+    "Alex Young": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "young",
+            "social media",
+            "tv"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "yl2ZDV1MzN4HbQJbMihG"
+        }
+    },
+    "Mark Convo": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "relaxed",
+            "middle-aged",
+            "conversation",
+            "tv",
+            "english (american)",
+            "en-us"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "1SM7GgM6IMuvQlz2BwM3"
+        }
+    },
+    "Michael Vincent": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "relaxed",
+            "middle-aged",
+            "conversation",
+            "tv",
+            "english (american)",
+            "en-us"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "uju3wxzG5OhpWcoi3SMy"
+        }
+    },
+    "Adam Stone": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "relaxed",
+            "middle-aged",
+            "conversation",
+            "tv",
+            "english (british)",
+            "en-us"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "NFG5qt843uXKj4pFvR7C"
+        }
+    },
+    "David Epic": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "epic"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "FF7KdobWPaiR0vkcALHF"
+        }
+    },
+    "George": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "booming",
+            "sarcastic",
+            "witty",
+            "gruff",
+            "opinionated",
+            "theatrical"
+        ],
+        "energy": "high",
+        "provider_ids": {
+            "elevenlabs": "GYRkDG6JY3LCavzmy3fR"
+        }
+    },
+    "Viraj Energetic": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "indian",
+            "young",
+            "opinionated"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "bajNon13EdhNMndG3z05"
+        }
+    },
+    "oracle": {
+        "provider": "elevenlabs",
+        "gender": "other",
+        "traits": [
+            "ai"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "JFzeDLA1raIfEUw8dPeQ"
+        }
+    },
+    "Joseph": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "middle-aged",
+            "relaxed",
+            "conversation",
+            "tv",
+            "english (american)",
+            "en-us"
+        ],
+        "energy": "low",
+        "model": "eleven_flash_v2_5",
+        "provider_ids": {
+            "elevenlabs": "J5iaaqzR5zn6HFG4jV3b",
+            "heygen": "2a195bd043704a3c83a295ef4f0520c8"
+        }
+    },
+    "Juniper": {
+        "provider": "elevenlabs",
+        "gender": "female",
+        "traits": [
+            "conversation",
+            "tv",
+            "english (american)",
+            "en-us"
+        ],
+        "energy": "low",
+        "provider_ids": {
+            "elevenlabs": "aMSt68OGf4xUZAnLpTU8",
+            "heygen": "6c59435117b84644a0f59cd0ee3ce5dc"
+        }
+    },
+    "Jarvis2": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "polite",
+            "dry",
+            "articulate",
+            "cynical",
+            "refined",
+            "ai",
+            "measured"
+        ],
+        "energy": "low",
+        "provider_ids": {
+            "elevenlabs": "1mjI4KQdDWBxWVGmbdMW",
+            "heygen": "a2d06b919ed04a67b61af597ed616495"
+        }
+    },
+    "bytehole": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "gruff",
+            "sarcastic",
+            "loud",
+            "cocky",
+            "expressive",
+            "ai",
+            "erratic"
+        ],
+        "energy": "high",
+        "provider_ids": {
+            "elevenlabs": "reNtLqcdep8gn0mgO4nP",
+            "heygen": "4e9b1e14f16b40269a7904822d72afd0"
+        }
+    },
+    "Female Robot": {
+        "provider": "elevenlabs",
+        "gender": "female",
+        "traits": [
+            "robotic"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "weA4Q36twV5kwSaTEL0Q",
+            "heygen": "db6897f735a742c7b6292337a3a37a77"
+        }
+    },
+    "Haven Sands": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "upbeat",
+            "young",
+            "social media"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "x8xv0H8Ako6Iw3cKXLoC",
+            "heygen": "6b6c447c508d4faeaa2f015c5b6beadf"
+        }
+    },
+    "Educational Elias2x": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "confident",
+            "young",
+            "informative",
+            "educational"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "bYS7cEY0uRew5lIOkGCu",
+            "heygen": "c5f95994165f48ac88cd3d3859c6da83"
+        }
+    },
+    "Nigel": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "senior",
+            "british",
+            "social media",
+            "english (british)",
+            "en-gb"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "GYRkDG6JY3LCavzmy3fR",
+            "heygen": "65a458d6506d42598a53652b031fb5fa"
+        }
+    },
+    "David Hertel": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "upbeat",
+            "middle-aged",
+            "entertainment",
+            "tv",
+            "english (american)",
+            "en-us"
+        ],
+        "model": "eleven_flash_v2_5",
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "FmJ4FDkdrYIKzBTruTkV",
+            "heygen": "bdf3d51268e84bd6b1d0f25bd3e3b1d4"
+        }
+    },
+    "Jardon Pro": {
+        "provider": "elevenlabs",
+        "gender": "male",
+        "traits": [
+            "upbeat",
+            "professional",
+            "entertainment",
+            "tv",
+            "english (american)",
+            "en-us"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "elevenlabs": "q5MmJjJQLLpmdheE5NxW",
+            "heygen": "6fefe76872fe453abb830432669ee07a"
+        }
+    },
+    "Kore": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "firm",
+            "authoritative",
+            "clear"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Kore"
+        }
+    },
+    "Puck": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "upbeat",
+            "energetic",
+            "playful"
+        ],
+        "energy": "high",
+        "provider_ids": {
+            "gemini": "Puck"
+        }
+    },
+    "Charon": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "informative",
+            "educational",
+            "measured"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Charon"
+        }
+    },
+    "Zephyr": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "bright",
+            "clear",
+            "articulate"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Zephyr"
+        }
+    },
+    "Enceladus": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "breathy",
+            "soft",
+            "gentle"
+        ],
+        "energy": "low",
+        "provider_ids": {
+            "gemini": "Enceladus"
+        }
+    },
+    "Fenrir": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "excitable",
+            "animated",
+            "dynamic"
+        ],
+        "energy": "high",
+        "provider_ids": {
+            "gemini": "Fenrir"
+        }
+    },
+    "Leda": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "youthful"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Leda"
+        }
+    },
+    "Orus": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "firm"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Orus"
+        }
+    },
+    "Aoede": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "breezy"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Aoede"
+        }
+    },
+    "Callirrhoe": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "easy-going"
+        ],
+        "energy": "low",
+        "provider_ids": {
+            "gemini": "Callirrhoe"
+        }
+    },
+    "Autonoe": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "bright"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Autonoe"
+        }
+    },
+    "Iapetus": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "clear"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Iapetus"
+        }
+    },
+    "Umbriel": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "easy-going"
+        ],
+        "energy": "low",
+        "provider_ids": {
+            "gemini": "Umbriel"
+        }
+    },
+    "Algieba": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "smooth"
+        ],
+        "energy": "low",
+        "provider_ids": {
+            "gemini": "Algieba"
+        }
+    },
+    "Despina": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "smooth"
+        ],
+        "energy": "low",
+        "provider_ids": {
+            "gemini": "Despina"
+        }
+    },
+    "Erinome": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "clear"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Erinome"
+        }
+    },
+    "Algenib": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "gravelly"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Algenib"
+        }
+    },
+    "Rasalgethi": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "informative"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Rasalgethi"
+        }
+    },
+    "Laomedeia": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "upbeat"
+        ],
+        "energy": "high",
+        "provider_ids": {
+            "gemini": "Laomedeia"
+        }
+    },
+    "Achernar": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "soft"
+        ],
+        "energy": "low",
+        "provider_ids": {
+            "gemini": "Achernar"
+        }
+    },
+    "Alnilam": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "firm"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Alnilam"
+        }
+    },
+    "Schedar": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "even"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Schedar"
+        }
+    },
+    "Gacrux": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "mature"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Gacrux"
+        }
+    },
+    "Pulcherrima": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "forward"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Pulcherrima"
+        }
+    },
+    "Achird": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "friendly"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Achird"
+        }
+    },
+    "Zubenelgenubi": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "casual"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Zubenelgenubi"
+        }
+    },
+    "Vindemiatrix": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "gentle"
+        ],
+        "energy": "low",
+        "provider_ids": {
+            "gemini": "Vindemiatrix"
+        }
+    },
+    "Sadachbia": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "lively"
+        ],
+        "energy": "high",
+        "provider_ids": {
+            "gemini": "Sadachbia"
+        }
+    },
+    "Sadaltager": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "knowledgeable"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Sadaltager"
+        }
+    },
+    "Sulafat": {
+        "provider": "gemini",
+        "gender": "other",
+        "traits": [
+            "warm"
+        ],
+        "energy": "moderate",
+        "provider_ids": {
+            "gemini": "Sulafat"
+        }
+    }
+}
