@@ -213,10 +213,9 @@ Remember: You're having a live conversation with a podcast listener who has call
         if not agent_id:
             return None
             
-        # ElevenLabs conversational agents can be accessed via their widget
-        # The widget handles all WebSocket connections internally
-        # Using deploy URL for public agent access
-        widget_url = f"https://elevenlabs.io/app/agents/deploy/{agent_id}"
+        # ElevenLabs conversational agents can be accessed via their public chat widget
+        # The correct public URL format is /convai/chat/{agent_id}
+        widget_url = f"https://elevenlabs.io/convai/chat/{agent_id}"
         logger.info(f"Generated widget URL for agent {agent_id}: {widget_url}")
         return widget_url
             
